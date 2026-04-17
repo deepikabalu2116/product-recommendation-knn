@@ -1,0 +1,6 @@
+{
+  "name": "Product Recommender",
+  "description": "A modern product recommendation system using the K-Nearest Neighbors (KNN) algorithm, featuring user authentication, wishlist, ratings, and reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
